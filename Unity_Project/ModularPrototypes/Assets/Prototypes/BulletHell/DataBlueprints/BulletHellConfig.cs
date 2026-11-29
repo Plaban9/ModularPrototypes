@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace ModularPrototypes.BulletHell.Data
 {
-    [CreateAssetMenu(fileName = "BulletHellConfig", menuName = "Data/Bullet Hell/Data/Bullet Hell Config")]
+    [CreateAssetMenu(fileName = "BulletHellConfig", menuName = "Data/Bullet Hell/Bullet Hell Config")]
     public class BulletHellConfig : ScriptableObject
     {
         #region Meta Data 

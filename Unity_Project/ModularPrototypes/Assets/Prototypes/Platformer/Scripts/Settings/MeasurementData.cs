@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace ModularPrototypes.Platformer.Measurements
 {
-    [CreateAssetMenu(fileName = "MeasurementData", menuName = "Data/Platformer/Data/Measurement Data")]
+    [CreateAssetMenu(fileName = "MeasurementData", menuName = "Data/Platformer/Measurement Data")]
     public class MeasurementData : ScriptableObject
     {
         [Header("Central Axis")]

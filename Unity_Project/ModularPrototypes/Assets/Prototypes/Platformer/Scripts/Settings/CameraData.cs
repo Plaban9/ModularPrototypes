@@ -3,7 +3,7 @@ using UnityEngine;
 namespace ModularPrototypes.Platformer.Measurements
 {
 
-    [CreateAssetMenu(fileName = "CameraData", menuName = "Data/Platformer/Data/Camera Data")]
+    [CreateAssetMenu(fileName = "CameraData", menuName = "Data/Platformer/Camera Data")]
     public class CameraData : ScriptableObject
     {
         [Header("Camera Settings")]

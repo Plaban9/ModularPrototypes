@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace ModularPrototypes.Platformer.Settings
 {
-    [CreateAssetMenu(fileName = "SettingsData", menuName = "Data/Platformer/Data/Settings")]
+    [CreateAssetMenu(fileName = "SettingsData", menuName = "Data/Platformer/Settings")]
     public class SettingsData : ScriptableObject
     {
         [SerializeField] private string settingsName;
